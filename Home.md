@@ -1,0 +1,8 @@
+Reverend Watters has been lead wedding officiant for about a decade now with I WANT TO MARRY YOU weddings. He is of native Hawaiian ancestry and is an ordained Kahu (pastor) in the Christian church and the founder of Wai Ola (Living Water) ministries. He and his wife Jade have been happily married 34+ years and love working together to provide their couples with the most wonderful and memorable Hawaiian wedding experience possible. We have a full roster of excellent, experienced and professional wedding ministers who can fill in, in case if Watters cannot attend the wedding.
+
+We, as I WANT TO MARRY YOU weddings believe that wedding day is the best day of any couple’s life and thus, we provide them with the highest quality services of [Renewing Vows in Hawaii](http://www.iwanttomarryyou.org) at beautiful locations anywhere on the island of Oahu. 
+
+You can select from a wide variety of Hawaii wedding packages featuring Hawaiian wedding theme elements, floral elements, and [Wedding Photography in Hawaii](http://www.iwanttomarryyou.org/photography/). We have a wide variety of additional wedding element options such as bouquets, videography, a sand ceremony and other interesting items to enhance your special day. Our Hawaii wedding venues include an elegant chapel, a former summer palace of Hawaii’s beloved Queen Emma, a lush tropical garden and, of course, your choice from among dozens of some of the most beautiful beaches in the world. 
+We are just one click away from you, get in touch with us.
+
+[Reverend Watters – Man who gets couple wedded on Hawaii beaches](http://iwanttomarryyouweddings.blogspot.com/2017/02/reverend-watters-man-who-gets-couple.html)
